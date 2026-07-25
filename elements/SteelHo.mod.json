@@ -1,0 +1,29 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:Steelingot",
+      "CUSTOM:SteelBlock",
+      "CUSTOM:Steelingot",
+      "CUSTOM:Steelingot",
+      "Items.NETHERITE_HOE",
+      "CUSTOM:Steelingot",
+      "",
+      "Items.STICK",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:SteelHoe",
+    "name": "steel_ho",
+    "namespace": "mod"
+  }
+}

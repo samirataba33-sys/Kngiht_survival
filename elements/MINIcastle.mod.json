@@ -1,0 +1,27 @@
+{
+  "_fv": 89,
+  "_type": "structure",
+  "definition": {
+    "structure": "mini_cast",
+    "projection": "rigid",
+    "ignoredBlocks": [
+      "Blocks.AIR"
+    ],
+    "spacing": 150,
+    "separation": 50,
+    "restrictionBiomes": [
+      "plains",
+      "beaches"
+    ],
+    "terrainAdaptation": "none",
+    "generationStep": "SURFACE_STRUCTURES",
+    "surfaceDetectionType": "WORLD_SURFACE_WG",
+    "useStartHeight": false,
+    "startHeightProviderType": "UNIFORM",
+    "startHeightMin": 0,
+    "startHeightMax": 128,
+    "size": 1,
+    "maxDistanceFromCenter": 64,
+    "jigsawPools": []
+  }
+}
